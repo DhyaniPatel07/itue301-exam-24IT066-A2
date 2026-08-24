@@ -1,0 +1,444 @@
+/* ================================
+   GLOBAL
+================================ */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f5f5fb;
+  color: #172033;
+}
+
+
+/* ================================
+   NAVBAR
+================================ */
+
+nav {
+  position: relative;
+
+  height: 78px;
+  padding: 0 45px;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+
+  background: #111827;
+  color: white;
+
+  border-bottom: 2px solid #8b5cf6;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.15);
+}
+
+
+/* FitZone - EXACT CENTER */
+
+nav h2 {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+
+  transform: translate(-50%, -50%);
+
+  margin: 0;
+
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+
+  color: #a855f7;
+}
+
+
+/* Navigation links */
+
+nav div {
+  display: flex;
+  align-items: center;
+}
+
+nav a {
+  color: #f3f4f6;
+
+  text-decoration: none;
+
+  margin-left: 22px;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  transition: 0.25s ease;
+}
+
+nav a:hover {
+  color: #a855f7;
+}
+
+
+/* Logout button */
+
+nav button {
+  margin-left: 20px;
+
+  padding: 8px 16px;
+
+  border: 1px solid #a855f7;
+  border-radius: 8px;
+
+  background: transparent;
+  color: white;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.25s ease;
+}
+
+nav button:hover {
+  background: #7c3aed;
+}
+
+
+/* ================================
+   PAGE
+================================ */
+
+.page {
+  width: min(1000px, 92%);
+  margin: 55px auto;
+
+  text-align: center;
+}
+
+.page h1 {
+  margin-bottom: 30px;
+
+  font-size: 38px;
+  font-weight: 800;
+
+  color: #111827;
+}
+
+.page h2 {
+  margin-top: 40px;
+
+  color: #374151;
+}
+
+
+/* ================================
+   FORM
+================================ */
+
+form {
+  width: 520px;
+  max-width: 100%;
+
+  margin: 25px auto;
+
+  padding: 38px;
+
+  background: white;
+
+  border-radius: 18px;
+
+  border: 1px solid #e5e7eb;
+
+  box-shadow:
+    0 15px 40px rgba(31, 41, 55, 0.12);
+
+  text-align: left;
+}
+
+
+/* Inputs */
+
+form input,
+form select {
+  width: 100%;
+
+  padding: 14px 16px;
+
+  margin: 8px 0 16px;
+
+  border: 1px solid #d1d5db;
+
+  border-radius: 9px;
+
+  background: #fafafa;
+
+  font-size: 15px;
+
+  outline: none;
+
+  transition: 0.25s ease;
+}
+
+form input:focus,
+form select:focus {
+  border-color: #8b5cf6;
+
+  background: white;
+
+  box-shadow:
+    0 0 0 3px rgba(139, 92, 246, 0.12);
+}
+
+
+/* ================================
+   BUTTON
+================================ */
+
+button {
+  padding: 12px 24px;
+
+  border: none;
+
+  border-radius: 9px;
+
+  background: linear-gradient(
+    135deg,
+    #7c3aed,
+    #9333ea
+  );
+
+  color: white;
+
+  font-size: 15px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: 0.25s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 7px 18px rgba(124, 58, 237, 0.3);
+}
+
+
+/* Login button */
+
+form button {
+  width: 100%;
+  margin-top: 8px;
+}
+
+
+/* ================================
+   SEARCH
+================================ */
+
+.page > input[type="text"] {
+  width: 100%;
+  max-width: 500px;
+
+  padding: 14px 18px;
+
+  margin: 10px auto 30px;
+
+  border: 1px solid #d1d5db;
+
+  border-radius: 10px;
+
+  font-size: 15px;
+
+  outline: none;
+
+  background: white;
+
+  display: block;
+}
+
+.page > input[type="text"]:focus {
+  border-color: #8b5cf6;
+
+  box-shadow:
+    0 0 0 3px rgba(139, 92, 246, 0.12);
+}
+
+
+/* ================================
+   TRAINER CARDS
+================================ */
+
+.trainer-card {
+  display: inline-block;
+
+  vertical-align: top;
+
+  width: 30%;
+
+  min-width: 240px;
+
+  margin: 10px;
+
+  padding: 24px;
+
+  background: white;
+
+  border-radius: 16px;
+
+  border: 1px solid #e5e7eb;
+
+  box-shadow:
+    0 8px 25px rgba(31, 41, 55, 0.08);
+
+  text-align: left;
+
+  transition: 0.3s ease;
+}
+
+.trainer-card:hover {
+  transform: translateY(-6px);
+
+  border-color: #a855f7;
+
+  box-shadow:
+    0 14px 32px rgba(31, 41, 55, 0.14);
+}
+
+.trainer-card h3 {
+  margin-top: 0;
+
+  font-size: 21px;
+
+  color: #111827;
+}
+
+.trainer-card p {
+  color: #6b7280;
+
+  line-height: 1.6;
+}
+
+.trainer-card p:last-child {
+  color: #7c3aed;
+
+  font-weight: 700;
+}
+
+
+/* ================================
+   DIVIDER
+================================ */
+
+hr {
+  margin: 40px 0;
+
+  border: 0;
+
+  border-top: 1px solid #e5e7eb;
+}
+
+
+/* ================================
+   BOOKING DISPLAY
+================================ */
+
+.page > div > h3 {
+  color: #111827;
+
+  font-size: 20px;
+}
+
+.page > div > p {
+  color: #6b7280;
+}
+
+
+/* ================================
+   MOBILE
+================================ */
+
+@media (max-width: 800px) {
+
+  nav {
+    height: auto;
+
+    min-height: 120px;
+
+    padding: 20px;
+
+    flex-direction: column;
+
+    justify-content: flex-end;
+
+    gap: 15px;
+  }
+
+  nav h2 {
+    position: static;
+
+    transform: none;
+
+    margin-bottom: 5px;
+  }
+
+  nav div {
+    flex-wrap: wrap;
+
+    justify-content: center;
+  }
+
+  nav a {
+    margin: 5px 10px;
+  }
+
+  nav button {
+    margin: 5px;
+  }
+
+  .page {
+    width: 94%;
+
+    margin: 35px auto;
+  }
+
+  .page h1 {
+    font-size: 30px;
+  }
+
+  .trainer-card {
+    display: block;
+
+    width: 100%;
+
+    margin: 15px 0;
+  }
+
+  form {
+    padding: 25px;
+  }
+}
+
+
+/* ================================
+   SMALL MOBILE
+================================ */
+
+@media (max-width: 500px) {
+
+  nav h2 {
+    font-size: 26px;
+  }
+
+  nav a {
+    font-size: 13px;
+
+    margin: 4px 7px;
+  }
+
+  .page h1 {
+    font-size: 26px;
+  }
+}
